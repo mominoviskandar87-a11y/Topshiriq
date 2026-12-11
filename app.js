@@ -2,7 +2,19 @@ const formEl=document.querySelector("form")
 console.log(formEl);
 
 
+async function getData(url) {
+    try{
+        let response=await fetch(url);
+        console.log(response);
+        console.log(response);        
+    }catch (error){}    
+}
 
+const btnEl=document.querySelector(".btnnnn")
+
+btnEl.addEventListener("click", ()=>{
+    getData("https://jsonbek.uz/api/products")
+})
 
 async function PostBook(url, bookData) {
     try{
